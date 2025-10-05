@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="seneca.college.vmums.MainController"
+            prefWidth="700" prefHeight="600">
+
+    <center>
+        <VBox spacing="10">
+            <padding>
+                <Insets top="15" right="15" bottom="15" left="15"/>
+            </padding>
+
+            <!-- Vehicle Details -->
+            <TitledPane text="Vehicle Details">
+                <content>
+                    <GridPane hgap="10" vgap="10">
+                        <padding>
+                            <Insets top="10" right="10" bottom="10" left="10"/>
+                        </padding>
+
+                        <Label text="Model:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+                        <TextField fx:id="modelField" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+                        <Label text="Make:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+                        <TextField fx:id="makeField" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+                        <Label text="Year:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+                        <TextField fx:id="yearField" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+                        <Label text="Type:" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+                        <ComboBox fx:id="typeComboBox" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+                    </GridPane>
+                </content>
+            </TitledPane>
+
+            <!-- Maintenance Records -->
+            <TitledPane text="Maintenance Record" expanded="true">
+                <content>
+                    <GridPane hgap="10" vgap="10">
+                        <padding>
+                            <Insets top="10" right="10" bottom="10" left="10"/>
+                        </padding>
+
+                        <Label text="Date:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+                        <DatePicker fx:id="maintenanceDatePicker" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+                        <Label text="Description:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+                        <TextField fx:id="maintenanceDescriptionField" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+                        <Label text="Cost:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+                        <TextField fx:id="maintenanceCostField" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+                    </GridPane>
+                </content>
+            </TitledPane>
+
+            <!-- Usage Logs -->
+            <TitledPane text="Usage Log" expanded="true">
+                <content>
+                    <GridPane hgap="10" vgap="10">
+                        <padding>
+                            <Insets top="10" right="10" bottom="10" left="10"/>
+                        </padding>
+
+                        <Label text="Start Date:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+                        <DatePicker fx:id="startDatePicker" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+                        <Label text="End Date:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+                        <DatePicker fx:id="endDatePicker" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+                        <Label text="Kilometers Driven:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+                        <TextField fx:id="kmDrivenField" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+                    </GridPane>
+                </content>
+            </TitledPane>
+
+            <!-- Action Buttons -->
+            <HBox spacing="15" alignment="CENTER">
+                <padding>
+                    <Insets top="10" right="10" bottom="10" left="10"/>
+                </padding>
+
+                <Button text="Clear" fx:id="clearButton"/>
+                <Button text="Save" fx:id="saveButton"/>
+                <Button text="View Summary" fx:id="viewSummaryButton"/>
+            </HBox>
+        </VBox>
+    </center>
+</BorderPane>

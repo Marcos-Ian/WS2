@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="seneca.college.vmums.SummaryController"
+            prefWidth="500" prefHeight="400">
+
+    <top>
+        <VBox spacing="10">
+            <padding>
+                <Insets top="15" right="15" bottom="10" left="15"/>
+            </padding>
+
+            <Label text="Select Data to View:"/>
+            <ComboBox fx:id="dataTypeComboBox" prefWidth="200"/>
+        </VBox>
+    </top>
+
+    <center>
+        <TextArea fx:id="summaryTextArea" editable="false" wrapText="true">
+            <padding>
+                <Insets top="10" right="15" bottom="10" left="15"/>
+            </padding>
+        </TextArea>
+    </center>
+
+    <bottom>
+        <HBox spacing="10" alignment="CENTER_RIGHT">
+            <padding>
+                <Insets top="10" right="15" bottom="15" left="15"/>
+            </padding>
+            <Button text="Close" fx:id="closeButton"/>
+        </HBox>
+    </bottom>
+</BorderPane>
